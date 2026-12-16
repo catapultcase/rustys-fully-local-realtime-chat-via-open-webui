@@ -2,7 +2,7 @@
 
 > **Streamed answers:** this is the voice provider for them. Its `bridge/patch-bridge.py` also speaks the text
 > Open WebUI streams while the chat model writes, in whole sentences, and keeps it in the voice model's history. Use it
-> with Open WebUI v0.12.3 built from [RustyRealTime](https://github.com/catapultcase/RustyRealTime)
+> with Open WebUI v0.14.0 built from [RustyRealTime](https://github.com/catapultcase/RustyRealTime)
 > (streaming on in Admin → Audio). The request was closed upstream (open-webui#32311), so this stays a personal patch.
 
 Our setup for Open WebUI 0.12's **Realtime** call mode with no cloud anywhere. Small talk is answered
